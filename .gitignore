@@ -1,0 +1,5 @@
+.secrets/
+downloads/
+captures/
+*.csv
+.DS_Store
